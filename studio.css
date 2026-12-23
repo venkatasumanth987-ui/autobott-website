@@ -1,0 +1,456 @@
+/* Autobott sections: services, process, team, contact and footer. */
+
+.clients ul,
+.clients ol,
+.contact ul { list-style: none; }
+
+.clients section { scroll-margin-top: 48px; }
+.clients section + section { margin-top: clamp(72px, 8vw, 112px); }
+
+.freight .clients-head p { font-size: 15px; }
+
+.clients h3 {
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
+.clients li p {
+  color: rgba(246, 236, 217, .74);
+  font-size: 15.5px;
+  line-height: 1.5;
+}
+
+.clients small { color: rgba(246, 236, 217, .66); font-size: 13px; line-height: 1.5; }
+
+/* ---------- Services ---------- */
+
+/* The left side stays put while the list scrolls past on the right. */
+.split {
+  display: grid;
+  grid-template-columns: 5fr 6.6fr;
+  gap: clamp(40px, 6vw, 88px);
+}
+
+.split-side { position: sticky; top: 44px; align-self: start; }
+
+.freight .split .clients-head { display: block; padding: 0; border: 0; }
+.freight .split .clients-head h2 { font-size: clamp(32px, 3.9vw, 50px); }
+.freight .split .clients-head p { max-width: 40ch; margin-top: 18px; font-size: 16px; }
+
+#services-art {
+  display: block;
+  width: 100%;
+  height: clamp(200px, 100svh - 370px, 370px);
+  margin-top: 36px;
+}
+
+.services { counter-reset: service; border-top: 1px solid var(--rule); }
+
+.service {
+  display: grid;
+  grid-template-columns: clamp(62px, 7vw, 92px) 1fr;
+  gap: 10px 14px;
+  align-items: baseline;
+  padding: 30px 0 32px;
+  counter-increment: service;
+  border-bottom: 1px solid var(--rule);
+}
+
+.service > * { grid-column: 2; }
+
+.service::before {
+  content: counter(service, decimal-leading-zero);
+  font-family: var(--font-display);
+  font-size: clamp(44px, 4.4vw, 60px);
+  line-height: 1;
+  letter-spacing: -.04em;
+  color: var(--gold);
+}
+
+.clients .service h3 { font-size: clamp(25px, 2.5vw, 34px); line-height: 1.18; letter-spacing: -.015em; transition: color .3s ease; }
+.clients .service p { max-width: 46ch; font-size: clamp(17px, 1.45vw, 19px); }
+.clients .service small { font-size: 15.5px; }
+
+@media (min-width: 901px) {
+  .service::before { opacity: .5; transition: opacity .3s ease; }
+  .service.on::before { opacity: 1; }
+  .clients .service.on h3 { color: #f6c95f; }
+}
+
+@media (max-width: 900px) {
+  .split { grid-template-columns: 1fr; gap: 36px; }
+  .split-side { position: static; }
+  #services-art { height: 280px; }
+}
+
+/* ---------- Process ---------- */
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 28px;
+  padding-top: 44px;
+  counter-reset: step;
+}
+
+.step { display: flex; flex-direction: column; counter-increment: step; }
+
+.step::before {
+  content: counter(step);
+  margin-bottom: 22px;
+  font-family: var(--font-display);
+  font-size: 64px;
+  line-height: 1;
+  color: var(--gold);
+}
+
+.step p { margin: 10px 0 18px; }
+.step small { margin-top: auto; color: var(--ink); font-weight: 700; }
+
+/* ---------- Team ---------- */
+
+.team {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  padding-top: 44px;
+}
+
+.photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 20px;
+  border: 1px solid rgba(224, 166, 58, .35);
+  border-radius: 6px;
+}
+
+.clients .role { margin: 4px 0 12px; color: var(--gold); font-size: 14px; font-weight: 700; }
+
+.clients :focus-visible { outline-color: var(--ink); }
+
+/* ---------- Contact ---------- */
+
+.contact {
+  position: relative;
+  padding: calc(38vh + 24px) 0 36px;
+  background: #000;
+  isolation: isolate;
+  color: #fff;
+}
+
+.contact-in { width: min(1120px, 100% - 128px); margin: 0 auto; }
+
+.contact-in {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: clamp(40px, 7vw, 96px);
+  align-items: start;
+}
+
+.contact h2 {
+  font-family: var(--font-display);
+  font-size: clamp(34px, 5.2vw, 68px);
+  font-weight: 400;
+  letter-spacing: -.06em;
+  line-height: 1.12;
+}
+
+.contact-copy > p { max-width: 42ch; margin: 22px 0 0; color: #d6cab6; font-size: 17px; line-height: 1.55; }
+
+.form { display: grid; gap: 20px; }
+.form label { display: grid; gap: 8px; color: #d6cab6; font-size: 14px; font-weight: 500; }
+
+.form input,
+.form textarea {
+  width: 100%;
+  padding: 13px 16px;
+  border: 1px solid #8a6d3b;
+  border-radius: 12px;
+  background: #12100d;
+  color: #fff;
+  font: 400 16px/1.5 var(--font-sans);
+}
+
+.form textarea { resize: vertical; }
+.form input:focus-visible,
+.form textarea:focus-visible { outline-offset: 0; }
+
+.form-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+
+.send {
+  padding: 14px 26px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #f6d98f, #e0a63a 60%, #c98f2b);
+  color: #1a0d05;
+  font-size: 15px;
+  font-weight: 600;
+  transition: transform .25s var(--ease), background .25s ease;
+}
+
+.send.alt { background: #1a1713; box-shadow: inset 0 0 0 1px #b57a1f; color: #f6d98f; }
+.send:hover { transform: translateY(-2px); }
+.send.alt:hover { background: #2a241b; }
+
+.form-note { color: #ab9f8c; font-size: 13px; line-height: 1.5; }
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 860px) {
+  .steps { grid-template-columns: 1fr 1fr; gap: 44px 28px; }
+  .contact-in { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 720px) {
+  .contact-in { width: calc(100% - 44px); }
+  .team { grid-template-columns: 1fr; gap: 48px; }
+  .member { display: grid; grid-template-columns: 124px 1fr; grid-template-rows: auto auto 1fr; column-gap: 18px; }
+  .member > * { grid-column: 2; }
+  .member > .photo {
+    grid-column: 1;
+    grid-row: 1 / span 3;
+    align-self: start;
+    margin: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .steps { grid-template-columns: 1fr; }
+  .send { flex: 1 1 100%; }
+}
+
+/* ---------- One world: ties the train scene to the hero ---------- */
+
+/* The hero ends in black, so the train comes up out of that same black. */
+.freight .content::before {
+  content: "";
+  position: absolute;
+  inset: -2px 0 auto;
+  z-index: -1;
+  height: 85vh;
+  background: linear-gradient(#000 4%, rgba(6, 5, 4, .82) 30%, rgba(14, 12, 9, .4) 62%, rgba(14, 12, 9, 0));
+  pointer-events: none;
+}
+
+/* Hero light over the footage: a warm dusk. Multiply turns the white clouds
+   at the end into bronze smoke, so the page stays dark. */
+.freight .scene { isolation: isolate; }
+
+.freight .scene::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(#b0966a, #7a6440 46%, #5c4c33);
+  z-index: 1; /* the filtered video would otherwise paint on top */
+  mix-blend-mode: multiply;
+  pointer-events: none;
+}
+
+.freight .freight-title,
+.freight .clients-head h2 {
+  font-weight: 400;
+  letter-spacing: -.06em;
+  text-transform: none;
+}
+
+.freight .freight-title { font-size: calc(64 * var(--u)); line-height: 1.08; }
+.freight .clients-head h2 { line-height: 1.12; }
+
+@media (max-width: 609px), (orientation: portrait) {
+  .freight .freight-title { font-size: clamp(38px, calc(46 * var(--u)), 72px); }
+}
+
+/* Lets the hero video finish in pure black, with no visible edge. */
+.landing .bg::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 12vh;
+  background: linear-gradient(rgba(0, 0, 0, 0), #000 90%);
+}
+
+/* The hero's sky and horizon again, sinking into the black contact section.
+   Starts 2px early so no sub-pixel line shows where the sections meet. */
+.contact::before {
+  content: "";
+  position: absolute;
+  inset: -2px 0 auto;
+  z-index: -1;
+  height: calc(42vh + 2px);
+  background:
+    radial-gradient(82vw 24vh at 50% 42vh, #000 62%, rgba(0, 0, 0, 0)) no-repeat,
+    linear-gradient(var(--cloud) 2px, #15110b 9vh, #4a3515 19vh, #d79b35 27vh, #3a2910 33vh, #000 38vh) no-repeat;
+}
+
+/* ---------- Autobott colours over the template hero: black, red, gold ---------- */
+
+.landing .bg { isolation: isolate; }
+
+/* Strip the clip's own lavender and pink, then relight it: a calm charcoal sky
+   with soft gold code, and a gold edge on the lower curve. */
+.landing .bg-video { filter: grayscale(1) brightness(.8) contrast(1.45); }
+
+.landing .bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(#3f3b38, #38332f 36%, #4a4030 48%, #c08a34 62%, #7d5a22);
+  mix-blend-mode: multiply;
+}
+
+.landing .bg::after { z-index: 2; }
+
+.logo,
+.nav {
+  background: #0c0b0a;
+  box-shadow: 0 0 0 1px rgba(224, 166, 58, .5), var(--nav-shadow);
+}
+
+.nav-link { color: #f6ecd9; opacity: .72; }
+.nav-link:hover { opacity: 1; }
+.nav-link.active { color: #f0c35e; }
+
+.nav-link.active::after,
+.mobile-link.active::after { background: #f0c35e; box-shadow: -5px 0 0 #f0c35e, 5px 0 0 #f0c35e; }
+
+.nav-link:focus-visible,
+.mobile-menu :focus-visible { outline-color: #f0c35e; }
+
+.sign-in { background: var(--red); color: #fff; }
+.sign-in:hover { background: #a3282d; }
+
+.trust { --trust-bg: #0c0b0a; --trust-border: rgba(224, 166, 58, .6); --trust-text: #f6ecd9; }
+.avatar-inner { background: #e0a63a; color: #1a0d05; }
+
+.headline .line + .line { color: #f6c95f; }
+.subhead { color: #f6ecd9; --o: .9; }
+
+.cta {
+  background: linear-gradient(135deg, #f6d98f, #e0a63a 60%, #c98f2b);
+  box-shadow: 0 0 0 1px rgba(246, 217, 143, .3), 0 0 22px rgba(224, 166, 58, .4), 0 0 44px rgba(224, 166, 58, .16);
+  color: #1a0d05;
+}
+
+.cta:hover { box-shadow: 0 0 0 1px rgba(246, 217, 143, .5), 0 0 30px rgba(224, 166, 58, .6), 0 0 64px rgba(224, 166, 58, .28); }
+
+.stat-icon { color: #f0c35e; }
+.stat-label { color: #ab9f8c; }
+
+.mobile-menu { background: #12100d; box-shadow: 0 0 0 1px rgba(224, 166, 58, .45), 0 20px 60px rgba(0, 0, 0, .6); }
+.mobile-link { color: #f6ecd9; }
+.mobile-link.active { color: #f0c35e; }
+.mobile-sign-in { background: var(--red); }
+
+.burger { background: #0c0b0a; box-shadow: 0 0 0 1px rgba(224, 166, 58, .5), var(--nav-shadow); }
+.burger span { background: #f0c35e; }
+.burger[aria-expanded="true"] { background: #e0a63a; }
+.burger[aria-expanded="true"] span { background: #1a0d05; }
+
+/* The Autobott mark rising over the last horizon. */
+.contact-mark {
+  position: absolute;
+  top: 1vh;
+  left: 50%;
+  width: auto;
+  height: 22vh;
+  transform: translateX(-50%);
+  filter: drop-shadow(0 6px 26px rgba(240, 180, 70, .45));
+}
+
+.freight .scene video { filter: saturate(.7) brightness(1.05) contrast(1.08); } /* offsets the multiply above without washing out the clouds */
+.freight .freight-title span:last-child { color: #f6c95f; }
+.freight .feature svg { --tint: #f0c35e; }
+.freight .feature svg [fill="#F9F9F9"],
+.freight .feature svg[fill="#F9F9F9"] { fill: var(--tint); }
+.freight .feature svg [stroke="#F9F9F9"],
+.freight .feature svg[stroke="#F9F9F9"] { stroke: var(--tint); }
+
+/* ---------- Footer: dashed grid above the automation flow ---------- */
+
+.shore {
+  --line: rgba(241, 230, 205, .2);
+  position: relative;
+  overflow: hidden;
+  background: #000;
+  color: #f6ecd9;
+}
+
+.shore-cols {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  width: min(1180px, 100% - 96px);
+  margin: 0 auto;
+  padding-top: 40px;
+  border-left: 1px dashed var(--line);
+  text-align: center;
+}
+
+/* The horizontal rule runs the full width of the page. */
+.shore-cols::before {
+  content: "";
+  position: absolute;
+  top: 40px;
+  left: -50vw;
+  width: 200vw;
+  border-top: 1px dashed var(--line);
+}
+
+.shore-cols > * { padding: 44px 12px 0; border-right: 1px dashed var(--line); margin-top: -40px; padding-top: 84px; padding-bottom: 48px; }
+
+.shore-brand a { display: inline-flex; align-items: center; gap: 12px; }
+.shore-mark { width: 44px; height: 44px; object-fit: contain; }
+.shore-word { width: 118px; height: auto; }
+.shore-brand p { margin-top: 14px; color: #b3a995; font-size: 14px; line-height: 1.45; }
+
+.shore h2 { margin-bottom: 12px; font-size: 16px; font-weight: 500; }
+
+.shore nav { display: flex; flex-direction: column; align-items: center; }
+
+.shore nav a {
+  position: relative;
+  padding: 7px 0;
+  color: #b3a995;
+  font-size: 14px;
+  line-height: 1.3;
+  text-underline-offset: 5px;
+  transition: color .2s ease;
+}
+
+.shore nav a::before {
+  content: "-";
+  position: absolute;
+  right: calc(100% + 7px);
+  color: #f0c35e;
+  opacity: 0;
+  transform: translateX(-6px);
+  transition: opacity .2s ease, transform .2s var(--ease);
+}
+
+.shore nav a:hover,
+.shore nav a:focus-visible { color: #fff; text-decoration: underline; }
+.shore nav a:hover::before,
+.shore nav a:focus-visible::before { opacity: 1; transform: none; }
+
+/* Closes the grid, full width, before the artwork. */
+.shore-cols::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: -50vw;
+  width: 200vw;
+  border-top: 1px dashed var(--line);
+}
+
+#flow { display: block; width: 100%; height: 540px; }
+
+@media (max-width: 720px) {
+  .shore-cols { grid-template-columns: 1fr 1fr; align-content: start; width: calc(100% - 44px); }
+  .shore-cols > * { padding: 32px 8px 28px; margin-top: 0; }
+  .shore-cols > :nth-child(-n + 2) { border-bottom: 1px dashed var(--line); }
+  .shore-brand a { flex-direction: column; gap: 6px; }
+  #flow { height: 480px; }
+}
