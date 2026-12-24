@@ -52,18 +52,18 @@
 
         <div class="page">
           <header class="header">
-            <a class="logo" href="#home" aria-label="AUTOBOTT, home">
+            <a class="logo" href="index.html" aria-label="AUTOBOTT, home">
               <img src="assets/autobott-gold.webp" alt="" width="52" height="52" />
             </a>
+            <a class="word" href="index.html" tabindex="-1" aria-hidden="true">AUTO<span>BOTT</span></a>
 
             <nav class="nav" aria-label="Primary">
-              <a class="nav-link active" href="#home" aria-current="page">Home</a>
-              <a class="nav-link" href="#services">Services</a>
-              <a class="nav-link" href="#process">Process</a>
-              <a class="nav-link" href="#team">Team</a>
+              <a class="nav-link active" href="index.html" aria-current="page">Home</a>
+              <a class="nav-link" href="services.html">Services</a>
+              <a class="nav-link" href="about.html">About</a>
             </nav>
 
-            <a class="sign-in" href="#contact">Contact</a>
+            <a class="sign-in" href="contact.html">Contact</a>
 
             <button
               class="burger"
@@ -96,7 +96,7 @@
               tools your business grows on.
             </p>
 
-            <a class="cta anim" href="#contact" style="--d: 0.4s">Start a project</a>
+            <a class="cta anim" href="contact.html" style="--d: 0.4s">Start a project</a>
           </div>
 
           <!-- Final values live in the markup so they still show without JS. -->
@@ -125,12 +125,11 @@
         </div>
       </section>
 
-      <!-- 2. Why Autobott (scroll film), then services, process and team -->
+      <!-- 2. Why Autobott (scroll film), then services and team -->
       <div class="freight" id="why">
         <div class="track" id="track">
           <div class="scene" id="scene" aria-hidden="true">
-            <video id="clip" muted playsinline preload="auto" tabindex="-1"
-              poster="https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/5e018553-cb8a-420a-819f-fcdfa08e5df0.jpg"></video>
+            <canvas id="train"></canvas>
           </div>
 
           <div class="content">
@@ -192,150 +191,65 @@
           </div>
         </div>
 
-        <section class="clients" aria-label="Services, process and team">
+        <section class="clients" aria-label="Services and team">
           <div class="wrap">
-            <section id="services" aria-labelledby="services-title">
-            <div class="split">
-            <div class="split-side">
-            <header class="clients-head">
-              <h2 id="services-title"><span>Eight services.</span> <span>One team.</span> <span>Start anywhere.</span></h2>
-              <p>Begin with a single build or connect everything. Each project is made for the business that will use it, never bent out of a template.</p>
-            </header>
-            <canvas id="services-art" aria-hidden="true"></canvas>
-            </div>
-            <ul class="services">
-              <li class="service">
-                <h3>AI workflow automation</h3>
-                <p>Handoffs that used to need a person now run on their own, and tell you when something needs attention.</p>
-                <small>n8n, Make, Zapier</small>
-              </li>
-              <li class="service">
-                <h3>AI agents and chat</h3>
-                <p>Assistants that answer questions, qualify leads and take bookings, then pass the tricky ones to a human.</p>
-                <small>OpenAI, RAG, WhatsApp</small>
-              </li>
-              <li class="service">
-                <h3>Custom web applications</h3>
-                <p>Client portals, dashboards and internal tools made for your operation and easy to maintain.</p>
-                <small>Next.js, Postgres, Auth</small>
-              </li>
-              <li class="service">
-                <h3>Marketing websites</h3>
-                <p>Quick, well-structured pages that make your offer obvious and the next click easy.</p>
-                <small>Design, copy, Core Web Vitals</small>
-              </li>
-              <li class="service">
-                <h3>E-commerce stores</h3>
-                <p>Catalogue, checkout, stock and after-sale messages working together as a single system.</p>
-                <small>Shopify, Stripe, email</small>
-              </li>
-              <li class="service">
-                <h3>Brand and interface design</h3>
-                <p>An identity and a set of screens that hold up in production, not only in a mockup.</p>
-                <small>Identity, UI systems, Figma</small>
-              </li>
-              <li class="service">
-                <h3>Integrations and APIs</h3>
-                <p>Your software talking to each other properly, with checks and logs so nothing fails quietly.</p>
-                <small>REST, webhooks, OAuth</small>
-              </li>
-              <li class="service">
-                <h3>Care and optimisation</h3>
-                <p>We stay on after launch to watch, fix and steadily improve what we built.</p>
-                <small>Monitoring, support, reporting</small>
-              </li>
-            </ul>
-            </div>
+            <section aria-labelledby="build-title">
+              <header class="clients-head">
+                <h2 id="build-title"><span>What should we</span> <span>build for you?</span></h2>
+                <p>Choose a service and answer a few quick questions. We will reply with a clear scope and timeline.</p>
+              </header>
+              <ul class="index-list">
+                <li><a href="ai-workflow-automation.html">AI workflow automation</a></li>
+                <li><a href="ai-agents-and-chat.html">AI agents and chat</a></li>
+                <li><a href="custom-web-applications.html">Custom web applications</a></li>
+                <li><a href="marketing-websites.html">Marketing websites</a></li>
+                <li><a href="ecommerce-stores.html">E-commerce stores</a></li>
+                <li><a href="brand-and-interface-design.html">Brand and interface design</a></li>
+                <li><a href="integrations-and-apis.html">Integrations and APIs</a></li>
+                <li><a href="care-and-optimisation.html">Care and optimisation</a></li>
+              </ul>
+              <a class="cta quiet" href="services.html">See all services</a>
             </section>
 
-            <section id="process" aria-labelledby="process-title">
-            <header class="clients-head">
-              <h2 id="process-title"><span>Four stages.</span> <span>No surprises.</span></h2>
-              <p>Every stage ends with something you can hold, read or click, and we only move on once you are happy with it.</p>
-            </header>
-            <ol class="steps">
-              <li class="step">
-                <h3>Discover</h3>
-                <p>We learn how you work today, find the gaps and put the full scope on paper.</p>
-                <small>You get: a written brief</small>
-              </li>
-              <li class="step">
-                <h3>Design</h3>
-                <p>You click through the real screens and approve them before development begins.</p>
-                <small>You get: a clickable design</small>
-              </li>
-              <li class="step">
-                <h3>Build</h3>
-                <p>A fresh version lands every week, so you test as we go and never wait for a big reveal.</p>
-                <small>You get: weekly test builds</small>
-              </li>
-              <li class="step">
-                <h3>Launch and scale</h3>
-                <p>We go live with monitoring switched on and hand you the documentation for everything.</p>
-                <small>You get: a full handover</small>
-              </li>
-            </ol>
-            </section>
-
-            <section id="team" aria-labelledby="team-title">
-            <header class="clients-head">
-              <h2 id="team-title"><span>Three friends.</span> <span>One studio.</span></h2>
-              <p>You talk directly to the people designing and engineering your project, from the first message to the handover.</p>
-            </header>
-            <ul class="team">
-              <li class="member">
-                <img class="photo" src="assets/team-vaishnav.webp" alt="Portrait of Vaishnav Nadimpalli" width="880" height="1100" loading="lazy" />
-                <h3>Vaishnav Nadimpalli</h3>
-                <p class="role">Founder, design and websites</p>
-                <p>Leads each project and shapes how it looks. Takes care of branding, interface design, marketing websites and online stores.</p>
-              </li>
-              <li class="member">
-                <img class="photo" src="assets/team-sumanth.webp" alt="Portrait of B Venkata Sumanth" width="880" height="1100" loading="lazy" />
-                <h3>B Venkata Sumanth</h3>
-                <p class="role">AI and automation</p>
-                <p>Builds the workflows and AI agents that take over repetitive work, and connects the tools a business already uses.</p>
-              </li>
-              <li class="member">
-                <img class="photo" src="assets/team-vamsi.webp" alt="Portrait of P Vamsi Krishna" width="880" height="1100" loading="lazy" />
-                <h3>P Vamsi Krishna</h3>
-                <p class="role">Web apps and support</p>
-                <p>Develops the portals, dashboards and internal tools, then tests, monitors and improves them after launch.</p>
-              </li>
-            </ul>
+            <section aria-labelledby="people-title">
+              <header class="clients-head">
+                <h2 id="people-title"><span>Who you will</span> <span>work with</span></h2>
+                <p>Three friends run the studio. You talk directly to the people doing the work.</p>
+              </header>
+              <ul class="team faces">
+                <li>
+                  <img class="photo" src="assets/team-vaishnav.webp" alt="Portrait of Vaishnav Nadimpalli" width="880" height="1100" loading="lazy" />
+                  <h3>Vaishnav Nadimpalli</h3>
+                </li>
+                <li>
+                  <img class="photo" src="assets/team-sumanth.webp" alt="Portrait of B Venkata Sumanth" width="880" height="1100" loading="lazy" />
+                  <h3>B Venkata Sumanth</h3>
+                </li>
+                <li>
+                  <img class="photo" src="assets/team-vamsi.webp" alt="Portrait of P Vamsi Krishna" width="880" height="1100" loading="lazy" />
+                  <h3>P Vamsi Krishna</h3>
+                </li>
+              </ul>
+              <a class="cta quiet" href="about.html">About us and how we work</a>
             </section>
           </div>
         </section>
       </div>
 
       <!-- 3. Contact -->
-      <section class="contact" id="contact" aria-labelledby="contact-title">
+      <section class="contact closing" aria-labelledby="contact-title">
         <img class="contact-mark" src="assets/autobott-gold.webp" alt="" width="259" height="259" />
-        <div class="contact-in">
-          <div class="contact-copy">
-            <h2 id="contact-title">Got something<br />to build?</h2>
-            <p>Tell us what is slowing you down or what you want to launch. We will reply with a clear scope and timeline.</p>
-          </div>
-
-          <form class="form" id="enquiry">
-            <label>Name <input name="name" autocomplete="name" required /></label>
-            <label>Email <input name="email" type="email" autocomplete="email" required /></label>
-            <label>Contact number <input name="phone" type="tel" autocomplete="tel" required /></label>
-            <label>What would you like built? <textarea name="project" rows="4" required></textarea></label>
-            <div class="form-actions">
-              <button class="send" type="submit" value="whatsapp">Send on WhatsApp</button>
-              <button class="send alt" type="submit" value="email">Send by email</button>
-            </div>
-            <p class="form-note" role="status">Opens your own app with the message ready to send. We only use your details to reply.</p>
-          </form>
-        </div>
+        <h2 id="contact-title">Got something<br />to build?</h2>
+        <p>Tell us what is slowing you down or what you want to launch.</p>
+        <a class="cta" href="contact.html">Start a project</a>
       </section>
     </main>
 
-    <!-- 4. Footer: work in, results out -->
+    <!-- Footer: work in, results out -->
     <footer class="shore">
       <div class="shore-cols">
         <div class="shore-brand">
-          <a href="#home" aria-label="AUTOBOTT, back to top">
+          <a href="index.html" aria-label="AUTOBOTT, home">
             <img class="shore-mark" src="assets/autobott-gold.webp" alt="" width="259" height="259" />
             <img class="shore-word" src="assets/autobott-wordmark.webp" alt="" width="546" height="40" />
           </a>
@@ -344,9 +258,9 @@
         </div>
         <nav aria-labelledby="shore-studio">
           <h2 id="shore-studio">Studio</h2>
-          <a href="#services">Services</a>
-          <a href="#process">Process</a>
-          <a href="#team">Team</a>
+          <a href="services.html">Services</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
         </nav>
         <nav aria-labelledby="shore-talk">
           <h2 id="shore-talk">Talk to us</h2>
@@ -358,7 +272,7 @@
           <h2 id="shore-legal">Legal</h2>
           <a href="privacy-policy.html">Privacy policy</a>
           <a href="terms-and-conditions.html">Terms and conditions</a>
-          <a href="#home">Back to top</a>
+          <a href="#top">Back to top</a>
         </nav>
       </div>
       <canvas id="flow" aria-hidden="true"></canvas>
@@ -366,17 +280,14 @@
 
     <div class="overlay" hidden></div>
     <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile" hidden>
-      <a class="mobile-link active" href="#home" aria-current="page" style="--i: 0">Home</a>
-      <a class="mobile-link" href="#services" style="--i: 1">Services</a>
-      <a class="mobile-link" href="#process" style="--i: 2">Process</a>
-      <a class="mobile-link" href="#team" style="--i: 3">Team</a>
-      <a class="mobile-sign-in" href="#contact" style="--i: 4">Contact</a>
+      <a class="mobile-link active" href="index.html" aria-current="page" style="--i: 0">Home</a>
+      <a class="mobile-link" href="services.html" style="--i: 1">Services</a>
+      <a class="mobile-link" href="about.html" style="--i: 2">About</a>
+      <a class="mobile-sign-in" href="contact.html" style="--i: 3">Contact</a>
     </nav>
 
     <script src="main.js"></script>
     <script src="freight.js"></script>
-    <script src="contact.js"></script>
-    <script src="services.js"></script>
     <script src="flow.js"></script>
   </body>
 </html>

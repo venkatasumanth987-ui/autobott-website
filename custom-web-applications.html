@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0b0a09" />
+    <meta name="description" content="Client portals, dashboards and internal tools made for your operation and easy to maintain." />
+    <title>Custom web applications | AUTOBOTT</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- BubbledotICG-FinePos: font made from Web Fonts (http://www.onlinewebfonts.com/fonts), licensed by CC BY 4.0 -->
+    <link
+      href="https://db.onlinewebfonts.com/c/8cb707a9b8a73f8a7403336b861c3074?family=BubbledotICG-FinePos"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="assets/icon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="assets/icon.png" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="freight.css" />
+    <link rel="stylesheet" href="studio.css" />
+    <link rel="stylesheet" href="service.css" />
+  </head>
+  <body class="inner service-page">
+    <div class="topbar">
+      <header class="header">
+        <a class="logo" href="index.html" aria-label="AUTOBOTT, home">
+          <img src="assets/autobott-gold.webp" alt="" width="52" height="52" />
+        </a>
+        <a class="word" href="index.html" tabindex="-1" aria-hidden="true">AUTO<span>BOTT</span></a>
+
+        <nav class="nav" aria-label="Primary">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link active" href="services.html" aria-current="true">Services</a>
+          <a class="nav-link" href="about.html">About</a>
+        </nav>
+
+        <a class="sign-in" href="contact.html">Contact</a>
+
+        <button
+          class="burger"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </header>
+    </div>
+
+    <main class="sheet">
+      <div class="about">
+        <a class="cta quiet back" href="services.html">All services</a>
+        <p class="num" aria-hidden="true">03</p>
+        <h1>Custom web applications</h1>
+        <p class="lead">Client portals, dashboards and internal tools made for your operation and easy to maintain.</p>
+        <a class="cta to-form" href="#enquiry">Fill in the details</a>
+        <h2>What you get</h2>
+        <ul class="gets">
+          <li>Screens you click through and approve before we build</li>
+          <li>Logins with the right access for each person</li>
+          <li>Documentation, so the app is easy to maintain</li>
+        </ul>
+        <h2>We work with</h2>
+        <p>Next.js, Postgres, Auth</p>
+        <h2>What happens next</h2>
+        <p>We read your details and reply with a clear scope and timeline. Nothing is built until you approve it.</p>
+      </div>
+
+      <form class="form" id="enquiry" aria-labelledby="form-title">
+        <h2 id="form-title">Tell us the details</h2>
+        <input type="hidden" name="Service" value="Custom web applications" />
+        <fieldset>
+          <legend>Who will use it? <small>Pick any that fit</small></legend>
+          <div class="chips">
+            <label class="chip"><input type="checkbox" name="Who will use it" value="Customers" /><span>Customers</span></label>
+            <label class="chip"><input type="checkbox" name="Who will use it" value="Our staff" /><span>Our staff</span></label>
+            <label class="chip"><input type="checkbox" name="Who will use it" value="Managers" /><span>Managers</span></label>
+            <label class="chip"><input type="checkbox" name="Who will use it" value="Partners" /><span>Partners</span></label>
+          </div>
+        </fieldset>
+        <label>What should people be able to do in it? <textarea name="What it should do" rows="3" required></textarea></label>
+        <fieldset>
+          <legend>How do you handle this today?</legend>
+          <div class="chips">
+            <label class="chip"><input type="radio" name="How it is handled today" value="Spreadsheets" /><span>Spreadsheets</span></label>
+            <label class="chip"><input type="radio" name="How it is handled today" value="Paper" /><span>Paper</span></label>
+            <label class="chip"><input type="radio" name="How it is handled today" value="Other software" /><span>Other software</span></label>
+            <label class="chip"><input type="radio" name="How it is handled today" value="It is new" /><span>It is new</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>When do you need it?</legend>
+          <div class="chips">
+            <label class="chip"><input type="radio" name="Needed by" value="As soon as possible" /><span>As soon as possible</span></label>
+            <label class="chip"><input type="radio" name="Needed by" value="Within a month" /><span>Within a month</span></label>
+            <label class="chip"><input type="radio" name="Needed by" value="1 to 3 months" /><span>1 to 3 months</span></label>
+            <label class="chip"><input type="radio" name="Needed by" value="No rush" /><span>No rush</span></label>
+          </div>
+        </fieldset>
+        <label>Name <input name="Name" autocomplete="name" required /></label>
+        <label>Email <input name="Email" type="email" autocomplete="email" required /></label>
+        <label>Contact number <input name="Contact number" type="tel" autocomplete="tel" required /></label>
+        <div class="form-actions">
+          <button class="send" type="submit" value="whatsapp">Send on WhatsApp</button>
+          <button class="send alt" type="submit" value="email">Send by email</button>
+        </div>
+        <p class="form-note" role="status">Opens your own app with the message ready to send. We only use your details to reply.</p>
+      </form>
+    </main>
+
+    <section class="more-services">
+      <nav aria-labelledby="others">
+        <h2 id="others">Other services</h2>
+        <ul>
+          <li><a href="ai-workflow-automation.html"><span class="n" aria-hidden="true">01</span>AI workflow automation</a></li>
+          <li><a href="ai-agents-and-chat.html"><span class="n" aria-hidden="true">02</span>AI agents and chat</a></li>
+          <li><a href="marketing-websites.html"><span class="n" aria-hidden="true">04</span>Marketing websites</a></li>
+          <li><a href="ecommerce-stores.html"><span class="n" aria-hidden="true">05</span>E-commerce stores</a></li>
+          <li><a href="brand-and-interface-design.html"><span class="n" aria-hidden="true">06</span>Brand and interface design</a></li>
+          <li><a href="integrations-and-apis.html"><span class="n" aria-hidden="true">07</span>Integrations and APIs</a></li>
+          <li><a href="care-and-optimisation.html"><span class="n" aria-hidden="true">08</span>Care and optimisation</a></li>
+        </ul>
+      </nav>
+    </section>
+
+    <!-- Footer: work in, results out -->
+    <footer class="shore">
+      <div class="shore-cols">
+        <div class="shore-brand">
+          <a href="index.html" aria-label="AUTOBOTT, home">
+            <img class="shore-mark" src="assets/autobott-gold.webp" alt="" width="259" height="259" />
+            <img class="shore-word" src="assets/autobott-wordmark.webp" alt="" width="546" height="40" />
+          </a>
+          <p>Your busywork,<br />handled</p>
+          <p>© 2026 AUTOBOTT</p>
+        </div>
+        <nav aria-labelledby="shore-studio">
+          <h2 id="shore-studio">Studio</h2>
+          <a href="services.html">Services</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <nav aria-labelledby="shore-talk">
+          <h2 id="shore-talk">Talk to us</h2>
+          <a href="https://wa.me/918331853351" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="mailto:autobott.agency@gmail.com">Email</a>
+          <a href="https://www.instagram.com/_autobott" target="_blank" rel="noopener">Instagram</a>
+        </nav>
+        <nav aria-labelledby="shore-legal">
+          <h2 id="shore-legal">Legal</h2>
+          <a href="privacy-policy.html">Privacy policy</a>
+          <a href="terms-and-conditions.html">Terms and conditions</a>
+          <a href="#top">Back to top</a>
+        </nav>
+      </div>
+      <canvas id="flow" aria-hidden="true"></canvas>
+    </footer>
+
+    <div class="overlay" hidden></div>
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile" hidden>
+      <a class="mobile-link" href="index.html" style="--i: 0">Home</a>
+      <a class="mobile-link active" href="services.html" aria-current="true" style="--i: 1">Services</a>
+      <a class="mobile-link" href="about.html" style="--i: 2">About</a>
+      <a class="mobile-sign-in" href="contact.html" style="--i: 3">Contact</a>
+    </nav>
+
+    <script src="main.js"></script>
+    <script src="contact.js"></script>
+    <script src="flow.js"></script>
+  </body>
+</html>
