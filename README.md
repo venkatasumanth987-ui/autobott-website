@@ -1,19 +1,23 @@
-# 🚀 Autobott Website
+# Autobott | AI automation and web development
 
-A modern and responsive website built for **Autobott**.
+Autobott’s website presents eight services, from workflow automation and AI agents to custom web applications. Visitors can compare services, meet the team and start a project enquiry.
 
-Designed with a clean UI, smooth interactions, and a modern digital-agency experience.
+[Visit the website](https://autobott-website.vercel.app/) · [Alternate deployment](https://autobott-website.netlify.app)
 
-### 🌐 Live Demo
+[![Autobott homepage with service navigation and project enquiry](https://github.com/user-attachments/assets/6e0f2455-1cf5-4347-8422-c44c0957e7f1)](https://autobott-website.vercel.app/)
 
-[![Live Demo](https://img.shields.io/badge/🌐%20LIVE%20DEMO-Autobott%20Website-FFD700?style=for-the-badge)](https://autobott-website.netlify.app)
+## Explore the source
 
-### 🛠️ Built With
+- [Home](./index.html) introduces the studio and its services.
+- [Services](./services.html) links to individual offerings, including [workflow automation](./ai-workflow-automation.html) and [API integrations](./integrations-and-apis.html).
+- [Contact](./contact.html) and [contact.js](./contact.js) handle the enquiry form.
 
-- HTML5
-- CSS3
-- JavaScript
+## Preview locally
 
-### 👨‍💻 Developed by Autobott
+The site uses HTML, CSS and JavaScript. With Python installed, run the following command from the repository root and open [localhost:8000](http://localhost:8000).
 
-[View Source Code](https://github.com/venkatasumanth987-ui/autobott-website)
+```sh
+python -m http.server 8000 --bind 127.0.0.1
+```
+
+Developed by Autobott.
