@@ -2,7 +2,7 @@
 
 Autobott is a studio website for businesses exploring AI automation, integrations and web development. Visitors can compare eight services, meet the team and prepare a project enquiry.
 
-[![Visit the website](https://img.shields.io/badge/Visit_the_website-26354F?style=for-the-badge&logo=vercel&logoColor=white)](https://autobott-website.vercel.app/)
+[![Visit Website](./docs/readme/visit-website.svg)](https://autobott-website.vercel.app/)
 
 [![Autobott homepage with service navigation and project enquiry](https://github.com/user-attachments/assets/6e0f2455-1cf5-4347-8422-c44c0957e7f1)](https://autobott-website.vercel.app/)
 
@@ -59,7 +59,7 @@ python -m http.server 8000 --bind 127.0.0.1
 
 Check the navigation on a narrow screen and open a service page directly to verify its links. To test the [contact script](./contact.js), use sample text and stop at the draft. Opening the draft does not confirm delivery.
 
-Developed by Autobott. The Vercel and Netlify buttons above point to the two deployments.
+Developed by Autobott.
 
 ## About the author
 
