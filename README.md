@@ -17,13 +17,13 @@ A business may know that staff copy enquiries between several tools without know
 
 Start with the [service directory](./services.html). For example, routing incoming leads to the right person is a workflow question. Connecting the form to a CRM is an integration question. A project can involve both.
 
-![Which service fits the job?](./docs/readme/figure-1.svg)
+![Service directory](./docs/readme/service-directory.png)
 
 ### 2. Prepare an enquiry
 
 Open [Contact](./contact.html) and describe the current process, the tools involved and the outcome you want. The form prepares a message for WhatsApp or email. The visitor reviews and sends it in their own app.
 
-![How an enquiry reaches the team](./docs/readme/figure-2.svg)
+![Contact and enquiry form](./docs/readme/contact-and-enquiry-form.png)
 
 ## Languages and tools
 
@@ -38,12 +38,12 @@ Open [Contact](./contact.html) and describe the current process, the tools invol
 
 ```text
 autobott-website/
-├── index.html         Studio homepage
-├── services.html      Directory of eight services
-├── about.html         Team and background
-├── contact.html       Enquiry form
-├── contact.js         Message formatting and handoff
-└── assets/            Brand artwork and team photos
+â”œâ”€â”€ index.html         Studio homepage
+â”œâ”€â”€ services.html      Directory of eight services
+â”œâ”€â”€ about.html         Team and background
+â”œâ”€â”€ contact.html       Enquiry form
+â”œâ”€â”€ contact.js         Message formatting and handoff
+â””â”€â”€ assets/            Brand artwork and team photos
 ```
 
 ## Run locally
