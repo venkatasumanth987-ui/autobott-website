@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 334" width="1080" height="334" font-family="Arial, sans-serif">
+<rect width="1080" height="334" rx="18" fill="#101a2c"/>
+<text x="42" y="43" fill="#ffcf73" font-size="18" font-weight="700">AUTOBOTT    /    02</text>
+<text x="42" y="90" fill="#ffffff" font-size="34" font-weight="700">How an enquiry reaches the team</text>
+<rect x="42" y="123" width="316" height="134" rx="12" fill="#20304a"/>
+<text x="61" y="157" fill="#ffcf73" font-size="18" font-weight="700">01</text>
+<text x="61" y="196" fill="#ffffff" font-size="25" font-weight="700">Contact form</text>
+<text x="61" y="230" fill="#dbe6fc" font-size="19" font-weight="400">Describe the project</text>
+<rect x="378" y="123" width="316" height="134" rx="12" fill="#20304a"/>
+<text x="397" y="157" fill="#ffcf73" font-size="18" font-weight="700">02</text>
+<text x="397" y="196" fill="#ffffff" font-size="25" font-weight="700">Message draft</text>
+<text x="397" y="230" fill="#dbe6fc" font-size="19" font-weight="400">Choose email or WhatsApp</text>
+<rect x="714" y="123" width="316" height="134" rx="12" fill="#20304a"/>
+<text x="733" y="157" fill="#ffcf73" font-size="18" font-weight="700">03</text>
+<text x="733" y="196" fill="#ffffff" font-size="25" font-weight="700">Review and send</text>
+<text x="733" y="230" fill="#dbe6fc" font-size="19" font-weight="400">Confirm in your own app</text>
+<text x="42" y="303" fill="#c1cee3" font-size="20" font-weight="400">The website prepares the draft. The visitor controls delivery.</text>
+</svg>
