@@ -3,6 +3,7 @@
 Autobott is a studio website for businesses exploring AI automation, integrations and web development. Visitors can compare eight services, meet the team and prepare a project enquiry.
 
 [![Visit Website](./docs/readme/visit-website.svg)](https://autobott-website.vercel.app/)
+[![View Services](./docs/readme/view-services.svg)](https://autobott-website.vercel.app/services.html)
 
 [![Autobott homepage with service navigation and project enquiry](https://github.com/user-attachments/assets/6e0f2455-1cf5-4347-8422-c44c0957e7f1)](https://autobott-website.vercel.app/)
 
