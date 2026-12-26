@@ -2,8 +2,8 @@
 
 Autobott is a studio website for businesses exploring AI automation, integrations and web development. Visitors can compare eight services, meet the team and prepare a project enquiry.
 
-[![Visit Website](./docs/readme/visit-website.svg)](https://autobott-website.vercel.app/)
-[![View Services](./docs/readme/view-services.svg)](https://autobott-website.vercel.app/services.html)
+[![Visit Website](./assets/readme-assets/visit-website.svg)](https://autobott-website.vercel.app/)
+[![View Services](./assets/readme-assets/view-services.svg)](https://autobott-website.vercel.app/services.html)
 
 [![Autobott homepage with service navigation and project enquiry](https://github.com/user-attachments/assets/6e0f2455-1cf5-4347-8422-c44c0957e7f1)](https://autobott-website.vercel.app/)
 
@@ -17,13 +17,13 @@ A business may know that staff copy enquiries between several tools without know
 
 Start with the [service directory](./services.html). For example, routing incoming leads to the right person is a workflow question. Connecting the form to a CRM is an integration question. A project can involve both.
 
-![Service directory](./docs/readme/service-directory.png)
+![Service directory](./assets/readme-assets/service-directory.png)
 
 ### 2. Prepare an enquiry
 
 Open [Contact](./contact.html) and describe the current process, the tools involved and the outcome you want. The form prepares a message for WhatsApp or email. The visitor reviews and sends it in their own app.
 
-![Contact and enquiry form](./docs/readme/contact-and-enquiry-form.png)
+![Contact and enquiry form](./assets/readme-assets/contact-and-enquiry-form.png)
 
 ## Languages and tools
 
